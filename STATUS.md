@@ -15,6 +15,7 @@ THE RELAY IS DONE (leg 6, the walk; brief 07, diary 007). Live: https://qriousid
 
 ## Waiting for Clive
 
+- THE STEP-BY-STEP MOVE (`docs/steps/08-the-step-by-step-moves.md`). Decided, and held until Qrious Coding's members' door is open. Two things he should know: the same steps and the four pictures are ALSO in the open at Qrious Coding, in journal 056, so they are not hidden until that entry moves too (his call); and Qrious Coding's repo is public, so a lock on the site does not hide what is in the repo. A session was asked to prepare the members' page there.
 - WHO EACH PROJECT HELPS, in his own words, one line each. Until he says, that part is left off each project's page. It is only shown for LineSwiper, RenTherapy and Qrious Coding, where Qrious Coding already gives his words. The same words are wanted at Qrious Coding, where its bench says "pending" for five of the eight.
 - WHETHER QRIOUS BEE IS THE PAGES FOR THE EYES. `docs/PLAN.md` says so and Qrious Coding tells them in two places without saying it in one sentence. If the plan is wrong, strike the part called "The one that matters most" on that page.
 - THE PODCAST'S NAME and where it is heard. Until then it is "the podcast", with no link.
