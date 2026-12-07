@@ -27,12 +27,21 @@ Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the o
 
 ## The legs
 
-1. THE FRAME (Opus). The chosen look on every page; the words moved into text files in `content/`; the small build; the quick round covering every page; the front page rebuilt from the files, saying the same things as the bones. ALSO (`docs/PLAN.md`, section 7): the picture a shared link shows, and this site's own clock beside the first. NOT DONE. Leg 1 started, 03:06.
+1. THE FRAME (Opus). The chosen look on every page; the words moved into text files in `content/`; the small build; the quick round covering every page; the front page rebuilt from the files, saying the same things as the bones. ALSO (`docs/PLAN.md`, section 7): the picture a shared link shows, and this site's own clock beside the first. DONE, 03:18 (started 03:06, once the upload got through at 03:05). Look B is live on the front page; the words are text files in `content/`; the build and the quick round cover every page; two clocks; the shared link's picture. Brief 02, diary 002.
 2. THE PICTURES (Sonnet; on Clive's computer). Each of the eight live sites opened and pictured on a phone and on a computer, cropped to the site, made small, checked for anything private, one line each in `docs/PICTURES.md`. If a site cannot be opened, say which and carry on. NOT DONE.
 3. THE EIGHT PAGES (Sonnet). A page for each project, in the parts and the order of `docs/PLAN.md`, section 3, from what qriouscoding.com says in the open. The front page's list gains each project's picture and a link to its page. ALSO (section 7): the strip of three pictures on how the making changed, and Qrious Bee's page told in Qrious Coding's own words. NOT DONE.
 4. HOW AN IDEA GETS LAUNCHED (Sonnet). The launch of Coding for Humanity by the clock, with pictures of each step (the four of GitHub may be copied from Qrious Coding, named as copies with their date), and what a person needs before they start. NOT DONE.
 5. THE PODCAST AND YOUR IDEA (Sonnet). The page of `docs/PLAN.md`, section 3, part 4: apply to be on the podcast, or send in an idea. The invitation to apply is shown only if the prompt says the mailbox exists AND the podcast is taking guests; the address only if the mailbox exists. Otherwise the page says what is being made and that it will say when applying opens. The front page's invitation points to it. ALSO (section 7): the honest invitation, "Yours could be the first". NOT DONE.
 6. THE WALK (Sonnet). THE TEN-SECOND TOP FIRST (section 7): mend the top of the front page until a person new to it could say in ten seconds what it is and what to do. Then every page by keyboard alone, on a phone held upright, with scripts off; every link; every picture's words; each page's weight. Mend what fails. Then the report for Clive: the direct link first, at most five things to try, everything decided for him, anything half done. THE END. NOT DONE.
+
+## What leg 1 left for the legs after it
+
+- HOW THE WORDS ARE WRITTEN: `docs/WORDS.md`. Read it before adding a page, a project's body or a picture.
+- THE SITE IS BUILT, not written by hand: `content/` and `look/style.css` become `site/`. `public/` is gone. `bash tools/check.sh` builds and then checks every page. `node tools/serve.mjs` shows the built site at http://localhost:4173/ for looking at it.
+- A PICTURE goes in `content/pictures/`, with one line in `docs/PICTURES.md` (the quick round fails without it, and over 300 kilobytes). `picture:` and `picture words:` at the top of a project's file put it in that project's frame.
+- A PROJECT GETS ITS PAGE when its file gains a body. A new file in `content/` is a new page.
+- THE TWO FACTS from the prompt are the top of `content/site.md`. The invitation and the address already show and hide by them.
+- A BROWSER KEEPS OLD STYLES. The stylesheet's address now carries a mark that changes with it. Look at the live site after every save all the same.
 
 ## The prompt (the same for every leg; the first line names the leg)
 
