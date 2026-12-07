@@ -80,7 +80,22 @@ He names one in the prompt. The relay keeps to it on every page.
 - THE QUICK ROUND grows with the site: every page, every link inside the site, every picture has its words for someone who cannot see it, no em dash, nothing that looks like a key, each page light.
 - PICTURES live in `content/pictures/`, each with one line in `docs/PICTURES.md`: what it shows, where it was taken, that it holds nothing private.
 
-## 7. Later, his to decide
+## 7. What makes it worth sharing (Clive, 7 Dec, 02:17)
+
+"What would make this project really pop if I shared it to someone tomorrow.. What other ideas would you weave into the relay.."
+
+A session's six, woven into the legs. Each is his to strike.
+
+1. THE LINK ITSELF SHOWS A PICTURE. When the address is pasted into a message, the message shows a card. Today that card has words and no picture. Leg 1 makes one picture for it: the timetable with its last row, 01:17, Live. It is the first thing the person he shares it with will see, before they open anything.
+2. TWO CLOCKS, NOT ONE. The front page shows the launch of Coding for Humanity, and beside it this site's own: the idea at 01:46, the name bought and what the site is for at 02:04, the first save at 02:07, and the time it went live, taken from the upload that first got through. The page a visitor is reading is its own proof.
+3. THE TEN-SECOND TOP. A person given the link reads the top for ten seconds. In that time they must be able to say what the site is and what to do next. Leg 6 tests exactly that and mends the top until it passes.
+4. HOW THE MAKING CHANGED, IN THREE PICTURES. A year ago: pasting code from a chat window. Then: the code has a home. Now: a relay, and a site in under an hour. One strip on the front page, with pictures Qrious Coding already shows in the open.
+5. ONE THING THAT MATTERS. Among eight projects, the one a stranger will remember: pages a person can use with their eyes alone, built in one evening and in use now. Told only in the words Qrious Coding uses, with no picture of a person (section 4).
+6. THE HONEST INVITATION. No idea sent in by a visitor has been launched yet, and the page says so: "Yours could be the first." It is true, and it is a better invitation than a claim.
+
+NOT WOVEN IN, because each needs him first: what a launch really costs in money (his own figures, with where they come from); a short film of the screen; the podcast.
+
+## 8. Later, his to decide
 
 - A form on the site for sending an idea, in place of the address.
 - The podcast, beside the projects it launches.
