@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>The picture a shared link shows</title>
+<!-- This page is not part of the site. It is what content/pictures/share.png is a picture of.
+     To make the picture again after changing it, see docs/PICTURES.md. It must come out 1200 by 630. -->
+<style>
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; }
+body { background: #ffffff; color: #14110f; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; display: flex; flex-direction: column; }
+.card { flex: 1; display: grid; grid-template-columns: 500px 1fr; gap: 56px; padding: 52px 64px 40px; }
+.left { display: flex; flex-direction: column; justify-content: space-between; }
+.name { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; }
+h1 { font-size: 66px; font-weight: 800; line-height: 1.02; letter-spacing: -0.035em; }
+.where { font-size: 28px; font-weight: 700; }
+ol { list-style: none; padding: 0; border-top: 5px solid #14110f; font-variant-numeric: tabular-nums; align-self: center; }
+li { display: grid; grid-template-columns: 130px 1fr; align-items: baseline; padding: 15px 22px; border-bottom: 3px solid #14110f; font-size: 30px; line-height: 1.2; }
+li b { font-weight: 800; }
+li.live { background: #14110f; color: #ffd21f; padding: 24px 22px; font-size: 68px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; grid-template-columns: 240px 1fr; }
+.strip { display: flex; height: 34px; flex: none; }
+.strip i { flex: 1; }
+</style>
+</head>
+<body>
+<div class="card">
+<div class="left">
+<p class="name">Qrious Idea Launcher</p>
+<h1>From an idea to a live site in forty-seven minutes.</h1>
+<p class="where">qriousidealauncher.com</p>
+</div>
+<ol>
+<li><b>00:30</b><span>The idea.</span></li>
+<li><b>00:37</b><span>The name is bought.</span></li>
+<li><b>00:47</b><span>The hosting is made.</span></li>
+<li><b>00:54</b><span>The code has a home.</span></li>
+<li><b>01:12</b><span>One sentence says what it is for.</span></li>
+<li class="live"><b>01:17</b><span>Live.</span></li>
+</ol>
+</div>
+<div class="strip" aria-hidden="true">
+<i style="background:#ff6b5e"></i><i style="background:#5cc8ff"></i><i style="background:#ffd21f"></i><i style="background:#b79bff"></i><i style="background:#ff8fc7"></i><i style="background:#2ed3c6"></i><i style="background:#ff9f1c"></i><i style="background:#5fdc8b"></i>
+</div>
+</body>
+</html>

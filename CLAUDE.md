@@ -4,7 +4,7 @@ Someone with a good idea and no code: they see what one person has already launc
 # Qrious Idea Launcher: the rules every session reads first
 
 ## What this is
-qriousidealauncher.com: a site that showcases what Clive has made, shows how an idea goes from one sentence to its own address, and (not built yet) takes in ideas to launch.
+qriousidealauncher.com: a site that showcases what Clive has made, shows how an idea goes from one sentence to its own address, and takes in ideas to launch: by one email for now, with no form.
 It was begun on 7 December 2026 with the Qrious Coding method. Its story so far is in `docs/diary/`.
 
 ## Who I am
@@ -24,7 +24,7 @@ Clive. I am not a coder. Explain every step in plain words, explain any jargon t
 - It works for everyone: by keyboard alone, with scripts off, on a phone held upright (try 390 by 664), with colour never the only signal.
 
 ## How a change reaches the live site
-A save to `main` is live within a few minutes: GitHub runs `bash tools/check.sh`, then uploads the folder `public/` to the server (`.github/workflows/publish.yml`). Run the quick round yourself first. After the save, open https://qriousidealauncher.com/ and look. A green tick on GitHub is not proof, and a red cross is not proof either.
+A save to `main` is live within a few minutes: GitHub builds the site from `content/` into `site/` and runs the quick round on every page (`bash tools/check.sh` does both), then uploads the folder `site/` to the server (`.github/workflows/publish.yml`). The words are text files: how they are written is in `docs/WORDS.md`. Run the quick round yourself first. After the save, open https://qriousidealauncher.com/ and look. A green tick on GitHub is not proof, and a red cross is not proof either.
 
 ## Every session
 - Starts by reading `STATUS.md` and `DECISIONS.md`, and reads `DECISIONS.md` before asking Clive anything.
@@ -45,6 +45,11 @@ A save to `main` is live within a few minutes: GitHub runs `bash tools/check.sh`
 | `docs/steps/` | One brief for each piece of work |
 | `docs/diary/` | The project's own diary |
 | `docs/BRIEF.md`, `docs/REPORT.md` | The blank brief, and the shape of every report (from the Qrious Coding kit) |
-| `public/` | The live site |
-| `tools/check.sh` | The quick round |
+| `content/` | The words of every page, as text files, and the pictures (`docs/WORDS.md`, `docs/PICTURES.md`) |
+| `look/style.css` | The look, for every page: B, the contact sheet, in colour |
+| `static/` | Files copied to the site as they are |
+| `site/` | The built site. Made fresh by the build, never saved in the project |
+| `tools/build.mjs` | The small build: `content/` and `look/` into `site/` |
+| `tools/check.sh` | The quick round: builds, then checks every page (`tools/check.mjs`) |
+| `tools/serve.mjs` | Shows the built site on this computer, to look before a save |
 | `.github/workflows/publish.yml` | What GitHub does on every save to `main` |
