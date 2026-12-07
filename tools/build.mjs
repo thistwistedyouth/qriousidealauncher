@@ -238,7 +238,7 @@ function frames(projects, ninth, file, label) {
     ? '<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M12 18v4"></path><path d="M8 22h8"></path></svg>'
     : `<span class="no" aria-hidden="true">${projects.length + 1}</span>`;
   const words = ninth.lines.filter((l) => l.trim() !== '').join(' ');
-  lis.push(`<li class="yours"><a class="frame yours" href="#idea">${mic}<span class="words"><b>${inline(ninth.title, file)}</b><span>${inline(words, file)}</span></span></a></li>`);
+  lis.push(`<li class="yours"><a class="frame yours" href="/your-idea/">${mic}<span class="words"><b>${inline(ninth.title, file)}</b><span>${inline(words, file)}</span></span></a></li>`);
   return `<ol class="frames" aria-label="${esc(label)}">\n${lis.join('\n')}\n</ol>`;
 }
 

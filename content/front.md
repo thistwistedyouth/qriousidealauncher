@@ -10,7 +10,7 @@ frames words: Eight things made so far, in the order they were made, and a ninth
 ## Come on the podcast. We launch your idea. {#invitation}
 Tell us the idea and who it helps. On the show we plan it together, and it goes live.
 
-=> [Apply to be on the podcast](#idea)
+=> [Apply to be on the podcast](/your-idea/)
 [otherwise]
 ## A podcast is being made where ideas get launched. {#invitation}
 This page will say when applying opens.
@@ -92,6 +92,10 @@ Clive reads each one and replies to those he chooses. Your email is kept in his 
 Until then, do the first step. Write your idea as one sentence, and say who it helps.
 [end]
 [end]
+
+Nobody who found this site has had an idea launched here yet. Yours could be the first.
+
+=> [What to send, and what happens next](/your-idea/)
 
 Before you send it, ask the question every launch here is held to:
 

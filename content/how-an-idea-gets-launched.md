@@ -89,4 +89,4 @@ The method behind these steps is written down, with its mistakes, at Qrious Codi
 ## Your turn {#yours}
 Every step above is one a person who is not a coder did. If you have an idea, the first step is one sentence, and who it helps.
 
-=> [Send in an idea](/#idea)
+=> [Send in an idea](/your-idea/)

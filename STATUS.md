@@ -1,17 +1,17 @@
 # Status
 
-## Now (2026-12-07, 03:40)
+## Now (2026-12-07, 03:43)
 
-HOW AN IDEA GETS LAUNCHED IS IN (the showcase relay, leg 4; brief 05, diary 005). A page of its own tells one real launch, Coding for Humanity, by the clock: what a person needs before they start, each step with its picture (the four of GitHub are copies from Qrious Coding, dated 7 December 2026), what went wrong, and the eight procedures at Qrious Coding. https://qriousidealauncher.com/how-an-idea-gets-launched/
+THE PODCAST AND YOUR IDEA IS IN (the showcase relay, leg 5; brief 06, diary 006). A page of its own, https://qriousidealauncher.com/your-idea/, says: yours could be the first; apply to be on the podcast by one email; what to send (one sentence, and who it helps); the question every launch is held to; what happens next; what is not told yet.
 
-- NO SERVER ADDRESS, LOGIN NAME OR KEY is on the page. It says so, on purpose. The picture of the four keys shows only their names.
-- THE FRONT PAGE'S FIVE STEPS gained a key to the page.
-- THE INVITATION IS SHOWN (podcast: yes, mailbox: yes). To take it off, change a "yes" to "not yet" at the top of `content/site.md`.
-- THE WORDS ARE TEXT FILES in `content/` (`docs/WORDS.md`). The pictures, 23 of them, are in `content/pictures/`, each with a line in `docs/PICTURES.md`.
+- IT SHOWS ONLY WHAT IS TRUE. Both facts are yes now, so the invitation to apply and the address show. Each state was built and checked: podcast not yet shows "a podcast is being made" with the address for an idea; mailbox not yet shows no address at all.
+- THE MENU, THE FRONT PAGE'S INVITATION AND NINTH FRAME, AND THE LAUNCH PAGE'S KEY all go to it.
+- NO FORM. An application is an email with "My idea" already in its subject line.
+- THE WORDS ARE TEXT FILES in `content/` (`docs/WORDS.md`). The pictures, 24 of them, are in `content/pictures/`.
 
 ## Next
 
-1. THE RELAY CARRIES ON BY ITSELF: leg 5, the podcast and your idea, then leg 6, the walk (`docs/RELAY.md`). No stops. Clive checks at the end.
+1. THE RELAY CARRIES ON BY ITSELF: leg 6, the walk (`docs/RELAY.md`). No stops. Clive checks at the end.
 2. Clive, when it suits: send one email to qrious@qriousidealauncher.com from another address, to see it arrive. A session cannot test that.
 
 ## Waiting for Clive
@@ -20,6 +20,8 @@ HOW AN IDEA GETS LAUNCHED IS IN (the showcase relay, leg 4; brief 05, diary 005)
 - WHETHER QRIOUS BEE IS THE PAGES FOR THE EYES. `docs/PLAN.md` says so and Qrious Coding tells them in two places without saying it in one sentence. If the plan is wrong, strike the part called "The one that matters most" on that page.
 - THE PODCAST'S NAME and where it is heard. Until then it is "the podcast", with no link.
 - WHETHER EVERY GUEST'S IDEA IS LAUNCHED, or one chosen for each episode. The page says: "If you come on the show, the idea is planned there, with you, and launched."
+
+- WHETHER "YOURS COULD BE THE FIRST" IS STILL TRUE when he reads this: the page says nobody who found the site has had an idea launched here yet.
 
 ## Known issues
 

@@ -10,7 +10,7 @@ skip: Skip to the words
 ## Menu
 - [Launched](/#launched)
 - [How](/#how)
-- [Your idea](/#idea)
+- [Your idea](/your-idea/)
 
 ## Foot
 Started by Clive, of [Qrious Coding](https://qriouscoding.com/). Begun on 7 December 2026. Its plan and code are open for anyone to read, [on GitHub](https://github.com/thistwistedyouth/qriousidealauncher).
