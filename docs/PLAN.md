@@ -53,7 +53,11 @@ THE LOOK AND THE RELAY
    - What went wrong, plainly, and what was done about it.
    - Who it helps, in his words, in quotes. If he has not said, the part is left out. It is never guessed.
 3. HOW AN IDEA GETS LAUNCHED. The launch of Coding for Humanity told by the clock, with pictures of each step, and what a person needs before they start. Links to the procedures at Qrious Coding for the detail.
-4. SEND IN AN IDEA. What to send (one sentence, and who it helps). The pledge's question. What happens next, said plainly: he reads each one and replies to those he chooses; a launched idea is the sender's; a launch costs nothing and the sender takes on the running costs; one at a time. And the address, once the mailbox exists.
+4. APPLY TO BE ON THE PODCAST, OR SEND IN AN IDEA. Clive, 7 Dec, 02:34: "could we link it with apply to be on the podcast and we will launch your idea..."
+   - THE PODCAST IS THE MAIN DOOR. A person applies with one sentence and who it helps. If they come on the show, the idea is planned there, with them, and launched.
+   - What to send (one sentence, and who it helps). The pledge's question. What happens next, said plainly: he reads each one and replies to those he chooses; a launched idea is the sender's; a launch costs nothing and the sender takes on the running costs; one at a time.
+   - An idea can still be sent in without coming on the podcast.
+   - SHOWN ONLY WHEN TRUE. The invitation to apply appears once the mailbox exists AND he has said the podcast is taking guests. Until then the page says a podcast is being made where ideas get launched, and that it will say when applying opens. The podcast is named and linked only once it has a name and a place to be heard. The address appears once the mailbox exists.
 
 ## 4. The rules the pages keep
 
@@ -69,7 +73,7 @@ THE LOOK AND THE RELAY
 
 Three looks were drawn as a mock on 7 Dec, each the first screen on a computer:
 - A, THE TIMETABLE. Signal yellow and ink. The clock of one launch is the first thing seen. It is the look of the bones.
-- B, THE CONTACT SHEET. White, with the projects' pictures first, like a sheet of photographs, and one stamp that says live.
+- B, THE CONTACT SHEET, IN COLOUR. Redrawn at 02:34 ("ok maybe b but more colourful"). White, with nine frames like a sheet of photographs. Each of the eight projects sits on a colour of its own, with its picture and its name. The ninth frame is empty, with a dashed edge, and is the visitor's: "Your idea". Beside them, the headline ("Eight things one person made. Yours could be the ninth.") and the invitation to the podcast on ink. The colours: coral #ff6b5e, sky #5cc8ff, yellow #ffd21f, lilac #b79bff, pink #ff8fc7, turquoise #2ed3c6, orange #ff9f1c, green #5fdc8b, ink #14110f for every word. Colour is never the only signal: each frame carries its name. HIS "MAYBE" STANDS: the look is settled when he names it in the prompt.
 - C, THE BLANK. Deep indigo. The first thing seen is a sentence to finish: "My idea is ... It helps ..." The invitation comes before the proof.
 He names one in the prompt. The relay keeps to it on every page.
 
@@ -93,11 +97,11 @@ A session's six, woven into the legs. Each is his to strike.
 5. ONE THING THAT MATTERS. Among eight projects, the one a stranger will remember: pages a person can use with their eyes alone, built in one evening and in use now. Told only in the words Qrious Coding uses, with no picture of a person (section 4).
 6. THE HONEST INVITATION. No idea sent in by a visitor has been launched yet, and the page says so: "Yours could be the first." It is true, and it is a better invitation than a claim.
 
-NOT WOVEN IN, because each needs him first: what a launch really costs in money (his own figures, with where they come from); a short film of the screen; the podcast.
+NOT WOVEN IN, because each needs him first: what a launch really costs in money (his own figures, with where they come from); a short film of the screen. THE PODCAST was woven in at 02:34 (section 3, part 4).
 
 ## 8. Later, his to decide
 
 - A form on the site for sending an idea, in place of the address.
-- The podcast, beside the projects it launches.
+- The podcast: its name and where it is heard; whether every guest's idea is launched, or one chosen for each episode; each episode beside the project it launched.
 - The five older sites made by hand, as "before the method".
 - A keeper's page: what someone takes on when they carry a launched idea on.

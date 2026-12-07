@@ -5,10 +5,11 @@ Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the o
 ## Before you start it (Clive)
 
 1. THE UPLOAD. The first upload was refused at the login (7 Dec, 02:07). Check the FTP lock is off and set to stay off, and that the username and password entries match the host. Leg 1 stops at once, changing nothing, if the upload is still refused.
-2. THE LOOK. Open the mock, choose A, B or C, and put the letter in the prompt.
+2. THE LOOK. Open the mock, choose A, B or C, and put the letter in the prompt. B was redrawn in colour at 02:34, with the podcast (`docs/PLAN.md`, section 5).
 3. THE MAILBOX. Make qrious@qriousidealauncher.com at the host if you want ideas to come in by email, and say "yes" in the prompt. If it says "not yet", the page says sending is not open.
 4. RUN IT ON YOUR OWN COMPUTER, in the Claude desktop app, not in the cloud. Leg 2 opens your live sites to take their pictures, and a session in the cloud is kept away from most of the internet.
-5. WHO EACH PROJECT HELPS, in your own words, if you have them: one line each, in a chat, any time. Where you have not said, that part is left out.
+5. THE PODCAST. Say in the prompt whether it is taking guests yet. If "not yet", the page says a podcast is being made and nobody is asked to apply.
+6. WHO EACH PROJECT HELPS, in your own words, if you have them: one line each, in a chat, any time. Where you have not said, that part is left out.
 
 ## How a leg runs
 
@@ -30,7 +31,7 @@ Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the o
 2. THE PICTURES (Sonnet; on Clive's computer). Each of the eight live sites opened and pictured on a phone and on a computer, cropped to the site, made small, checked for anything private, one line each in `docs/PICTURES.md`. If a site cannot be opened, say which and carry on. NOT DONE.
 3. THE EIGHT PAGES (Sonnet). A page for each project, in the parts and the order of `docs/PLAN.md`, section 3, from what qriouscoding.com says in the open. The front page's list gains each project's picture and a link to its page. ALSO (section 7): the strip of three pictures on how the making changed, and Qrious Bee's page told in Qrious Coding's own words. NOT DONE.
 4. HOW AN IDEA GETS LAUNCHED (Sonnet). The launch of Coding for Humanity by the clock, with pictures of each step (the four of GitHub may be copied from Qrious Coding, named as copies with their date), and what a person needs before they start. NOT DONE.
-5. SEND IN AN IDEA (Sonnet). The page of `docs/PLAN.md`, section 3, part 4. The address is shown only if the prompt says the mailbox exists. The front page's invitation points to it. ALSO (section 7): the honest invitation, "Yours could be the first". NOT DONE.
+5. THE PODCAST AND YOUR IDEA (Sonnet). The page of `docs/PLAN.md`, section 3, part 4: apply to be on the podcast, or send in an idea. The invitation to apply is shown only if the prompt says the mailbox exists AND the podcast is taking guests; the address only if the mailbox exists. Otherwise the page says what is being made and that it will say when applying opens. The front page's invitation points to it. ALSO (section 7): the honest invitation, "Yours could be the first". NOT DONE.
 6. THE WALK (Sonnet). THE TEN-SECOND TOP FIRST (section 7): mend the top of the front page until a person new to it could say in ten seconds what it is and what to do. Then every page by keyboard alone, on a phone held upright, with scripts off; every link; every picture's words; each page's weight. Mend what fails. Then the report for Clive: the direct link first, at most five things to try, everything decided for him, anything half done. THE END. NOT DONE.
 
 ## The prompt (the same for every leg; the first line names the leg)
@@ -38,4 +39,5 @@ Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the o
     QRIOUS IDEA LAUNCHER, the showcase relay, leg 1: the frame
     Qrious Idea Launcher (repo thistwistedyouth/qriousidealauncher). Read CLAUDE.md, STATUS.md, DECISIONS.md, docs/PLAN.md and docs/RELAY.md. The first leg in docs/RELAY.md not marked DONE is yours: do it as "How a leg runs" says, then start the next leg yourself with this same prompt, its first line naming that leg. No stops. Begin your report with the relay's one line.
     The look is: [A, B or C]
+    The podcast is taking guests: [yes or not yet]
     The mailbox qrious@qriousidealauncher.com exists: [yes or not yet]
