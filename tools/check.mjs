@@ -96,6 +96,7 @@ ok(`The build made ${pages.length} page${pages.length === 1 ? '' : 's'}: ${pages
       let to = m[1].replace(/&amp;/g, '&');
       if (/^(https?:|mailto:|tel:)/.test(to)) continue;
       let [path, hash] = to.split('#');
+      path = path.split('?')[0];
       if (path === '') path = n;
       else if (!path.startsWith('/')) { say(`${n} links to "${to}". Links inside the site start with a slash.`); bad++; continue; }
       const isPage = path.endsWith('/');

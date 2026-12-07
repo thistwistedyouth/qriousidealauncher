@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, existsSync, copyFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(ROOT, 'content');
@@ -223,6 +224,8 @@ const siteParts = Object.fromEntries(sections(site.body, 'content/site.md').map(
 if (!siteParts.menu || !siteParts.foot) stop('content/site.md needs a "## Menu" and a "## Foot".');
 const css = readFileSync(join(ROOT, 'look', 'style.css'));
 const BUILD = process.env.GITHUB_SHA || 'not-stamped';
+// The styles' address carries a mark that changes when the styles do, so a browser that kept the old look fetches the new one.
+const CSS_MARK = createHash('sha256').update(css).digest('hex').slice(0, 8);
 
 function frame({ path, title, description, shareTitle, shareWords, main }) {
   const menu = siteParts.menu.lines.map((l) => l.trim().match(/^- \[([^\]]+)\]\(([^)\s]+)\)$/)).filter(Boolean)
@@ -249,7 +252,7 @@ function frame({ path, title, description, shareTitle, shareWords, main }) {
 <meta property="og:url" content="${ADDRESS}${path}">${shareTags}
 <meta name="build" content="${BUILD}">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=${CSS_MARK}">
 </head>
 <body>
 <a class="skip" href="#main">${esc(site.head.skip || 'Skip to the words')}</a>
