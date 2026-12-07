@@ -68,6 +68,8 @@ The three pictures are copies from [Qrious Coding](https://qriouscoding.com/jour
 4. **Let AI sessions build it, a small piece at a time.** You decide what goes live.
 5. **Put it up, and say what is not built yet.** A page that is honest about its gaps can go live on the first day.
 
+=> [See one launch, step by step, with pictures](/how-an-idea-gets-launched/)
+
 The whole method is written down, step by step, at [Qrious Coding](https://qriouscoding.com/).
 
 ## Have an idea? {#idea}
