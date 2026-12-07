@@ -27,7 +27,7 @@ Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the o
 
 ## The legs
 
-1. THE FRAME (Opus). The chosen look on every page; the words moved into text files in `content/`; the small build; the quick round covering every page; the front page rebuilt from the files, saying the same things as the bones. ALSO (`docs/PLAN.md`, section 7): the picture a shared link shows, and this site's own clock beside the first. NOT DONE.
+1. THE FRAME (Opus). The chosen look on every page; the words moved into text files in `content/`; the small build; the quick round covering every page; the front page rebuilt from the files, saying the same things as the bones. ALSO (`docs/PLAN.md`, section 7): the picture a shared link shows, and this site's own clock beside the first. NOT DONE. Leg 1 started, 03:06.
 2. THE PICTURES (Sonnet; on Clive's computer). Each of the eight live sites opened and pictured on a phone and on a computer, cropped to the site, made small, checked for anything private, one line each in `docs/PICTURES.md`. If a site cannot be opened, say which and carry on. NOT DONE.
 3. THE EIGHT PAGES (Sonnet). A page for each project, in the parts and the order of `docs/PLAN.md`, section 3, from what qriouscoding.com says in the open. The front page's list gains each project's picture and a link to its page. ALSO (section 7): the strip of three pictures on how the making changed, and Qrious Bee's page told in Qrious Coding's own words. NOT DONE.
 4. HOW AN IDEA GETS LAUNCHED (Sonnet). The launch of Coding for Humanity by the clock, with pictures of each step (the four of GitHub may be copied from Qrious Coding, named as copies with their date), and what a person needs before they start. NOT DONE.
