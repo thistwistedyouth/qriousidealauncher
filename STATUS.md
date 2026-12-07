@@ -7,8 +7,8 @@ THE BONES ARE UP (brief 01, diary 001). One page in `public/`: the clock of one 
 ## Next
 
 1. Clive: open https://qriousidealauncher.com/ and look. A new name can take a few hours to be found everywhere.
-2. The plan and the relay (`docs/PLAN.md`, `docs/RELAY.md`), written from his twenty answers.
-3. Clive starts the relay by pasting its one prompt.
+2. THE PLAN AND THE RELAY ARE WRITTEN (`docs/PLAN.md`, `docs/RELAY.md`), from his twenty answers.
+3. Clive: the five things under "Before you start it" in `docs/RELAY.md`, then paste its prompt, on his own computer.
 
 ## Waiting for Clive
 
@@ -16,4 +16,5 @@ THE BONES ARE UP (brief 01, diary 001). One page in `public/`: the clock of one 
 
 ## Known issues
 
+- THE FIRST UPLOAD WAS REFUSED AT THE LOGIN (02:07): the lock at the host, or the username or password entry. The page is saved and not yet live until that is mended.
 - The live read at the end of the upload may say "not seen yet" while the name is new. It never fails the run.

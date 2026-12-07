@@ -1,0 +1,41 @@
+# The relay: the showcase
+
+Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the one prompt that starts each | Read when: you were started as a leg | Written: 2026-12-07
+
+## Before you start it (Clive)
+
+1. THE UPLOAD. The first upload was refused at the login (7 Dec, 02:07). Check the FTP lock is off and set to stay off, and that the username and password entries match the host. Leg 1 stops at once, changing nothing, if the upload is still refused.
+2. THE LOOK. Open the mock, choose A, B or C, and put the letter in the prompt.
+3. THE MAILBOX. Make qrious@qriousidealauncher.com at the host if you want ideas to come in by email, and say "yes" in the prompt. If it says "not yet", the page says sending is not open.
+4. RUN IT ON YOUR OWN COMPUTER, in the Claude desktop app, not in the cloud. Leg 2 opens your live sites to take their pictures, and a session in the cloud is kept away from most of the internet.
+5. WHO EACH PROJECT HELPS, in your own words, if you have them: one line each, in a chat, any time. Where you have not said, that part is left out.
+
+## How a leg runs
+
+1. Read `CLAUDE.md`, `STATUS.md`, `DECISIONS.md`, `docs/PLAN.md` and this file. THE FIRST LEG BELOW NOT MARKED DONE IS YOURS.
+2. FIRST ACT: write "leg N started, HH:MM" on your leg's line below and save it, so anyone can see it is running.
+3. Clive is not answering. There are NO STOPS in this relay (his answer 20). Where a choice is needed, take the one easiest to undo and write it under "I decided for you".
+4. Write the leg as a brief in `docs/steps/`, starting with WHO DOES THIS HELP?, then build it.
+5. Run the quick round once: `bash tools/check.sh` (leg 1 makes it cover every page).
+6. Look: open the built site at 390 by 664 and 1280 by 800, take pictures and look at them before saving.
+7. Save the change to `main`. That uploads it. Then open https://qriousidealauncher.com/ once and look.
+8. Add one entry to `docs/diary/`. Mark the leg DONE below with the time and one line. Bring `STATUS.md` up to date.
+9. LAST ACT: start the next leg yourself, with the model its line names and the prompt below, its first line naming the next leg. If you cannot start another session and your work is saved, CARRY ON WITH THE NEXT LEG YOURSELF. If you can do neither, end your report with the prompt for the next leg, its name line first, and say plainly: not started.
+10. Stop the relay only for: a step that cannot be undone; anything private about to be saved; the quick round still failing after two mends; the upload refused.
+11. Begin the report (`docs/REPORT.md`) with one line: "Leg N DONE. Next: leg M, started" or "Next not started, because [why]".
+
+## The legs
+
+1. THE FRAME (Opus). The chosen look on every page; the words moved into text files in `content/`; the small build; the quick round covering every page; the front page rebuilt from the files, saying the same things as the bones. NOT DONE.
+2. THE PICTURES (Sonnet; on Clive's computer). Each of the eight live sites opened and pictured on a phone and on a computer, cropped to the site, made small, checked for anything private, one line each in `docs/PICTURES.md`. If a site cannot be opened, say which and carry on. NOT DONE.
+3. THE EIGHT PAGES (Sonnet). A page for each project, in the parts and the order of `docs/PLAN.md`, section 3, from what qriouscoding.com says in the open. The front page's list gains each project's picture and a link to its page. NOT DONE.
+4. HOW AN IDEA GETS LAUNCHED (Sonnet). The launch of Coding for Humanity by the clock, with pictures of each step (the four of GitHub may be copied from Qrious Coding, named as copies with their date), and what a person needs before they start. NOT DONE.
+5. SEND IN AN IDEA (Sonnet). The page of `docs/PLAN.md`, section 3, part 4. The address is shown only if the prompt says the mailbox exists. The front page's invitation points to it. NOT DONE.
+6. THE WALK (Sonnet). Every page by keyboard alone, on a phone held upright, with scripts off; every link; every picture's words; each page's weight. Mend what fails. Then the report for Clive: the direct link first, at most five things to try, everything decided for him, anything half done. THE END. NOT DONE.
+
+## The prompt (the same for every leg; the first line names the leg)
+
+    QRIOUS IDEA LAUNCHER, the showcase relay, leg 1: the frame
+    Qrious Idea Launcher (repo thistwistedyouth/qriousidealauncher). Read CLAUDE.md, STATUS.md, DECISIONS.md, docs/PLAN.md and docs/RELAY.md. The first leg in docs/RELAY.md not marked DONE is yours: do it as "How a leg runs" says, then start the next leg yourself with this same prompt, its first line naming that leg. No stops. Begin your report with the relay's one line.
+    The look is: [A, B or C]
+    The mailbox qrious@qriousidealauncher.com exists: [yes or not yet]

@@ -16,7 +16,7 @@ Clive. I am not a coder. Explain every step in plain words, explain any jargon t
 - No em dashes anywhere. Commas, full stops, hyphens.
 - THE TRUTH RULE: the site never shows a thing it does not have. No way to send an idea until one works. No clock that was not kept. No project called launched that is not live.
 - EVERY TIME ON THE SITE IS A REAL ONE, from a project's own diary or saves, with a link to where it is written.
-- THE SITE KEEPS ITS OWN PROMISE: no cookies, no analytics, nothing loaded from anywhere else, and light. `tools/check.sh` holds the first page to that. Changing any of these is Clive's to decide first, and the page's last lines change in the same save.
+- THE SITE KEEPS ITS OWN PROMISE: no cookies, no analytics, and light by default. Clive, 7 Dec: "we are flexible please go with what is helpful". So a script or a video is allowed only where it truly helps a visitor, on the terms in `docs/PLAN.md`, section 4, and the foot of each page always says truly what that page does. `tools/check.sh` holds every page to what it says.
 - NOTHING ABOUT A PERSON IS KEPT until Clive has agreed how (`docs/PLAN.md`).
 - ONLY WHAT HIS OTHER SITES ALREADY SAY IN THE OPEN is said about them here. No client, no person but Clive, nothing about anyone's health or life.
 - EVERY IDEA LAUNCHED HERE IS HELD TO THE PLEDGE at codingforhumanity.com: it helps people, and it is worth the power it takes. Would you burn a tree for this?
