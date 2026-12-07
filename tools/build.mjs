@@ -127,6 +127,29 @@ function clock(label, rows, file) {
   return `<div class="clock">\n<h3>${inline(label, file)}</h3>\n<ol class="log" aria-label="${esc(label)}, by the clock">\n${lis}\n</ol>\n<p class="source">${inline(from, file)}</p>\n</div>`;
 }
 
+// ---- A picture in the body: ![words for someone who cannot see it](a-file.jpg) then, if wanted, a caption.
+function pictureSize(path) {
+  const b = readFileSync(path);
+  if (b.slice(1, 4).toString() === 'PNG') return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+  if (b[0] === 0xff && b[1] === 0xd8) {
+    for (let i = 2; i < b.length - 9;) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const m = b[i + 1];
+      if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return { h: b.readUInt16BE(i + 5), w: b.readUInt16BE(i + 7) };
+      i += 2 + b.readUInt16BE(i + 2);
+    }
+  }
+  return null;
+}
+function figure(alt, name, caption, file) {
+  const path = join(CONTENT, 'pictures', name);
+  if (!existsSync(path)) stop(`${file}: the picture ${name} is not in content/pictures/.`);
+  const size = pictureSize(path);
+  const dims = size ? ` width="${size.w}" height="${size.h}"` : '';
+  const cls = /-phone\./.test(name) ? 'shot phone' : 'shot';
+  return `<figure class="${cls}"><img src="/pictures/${esc(name)}" alt="${esc(alt)}"${dims} loading="lazy">${caption ? `<figcaption>${inline(caption, file)}</figcaption>` : ''}</figure>`;
+}
+
 function blocks(lines, file, projects) {
   const out = []; // each: { kind, html }
   let para = [];
@@ -151,6 +174,8 @@ function blocks(lines, file, projects) {
       out.push({ kind: 'clock', html: clock(c[1], rows, file) });
       continue;
     }
+    const pic = t.match(/^!\[([^\]]+)\]\(([^)\s]+)\)\s*(.*)$/);
+    if (pic) { flush(); out.push({ kind: 'pic', html: figure(pic[1], pic[2], pic[3], file) }); continue; }
     if (/^\[the projects\]$/i.test(t)) { flush(); out.push({ kind: 'made', html: madeList(projects) }); continue; }
     if (t.startsWith('### ')) { flush(); out.push({ kind: 'h3', html: `<h3>${inline(t.slice(4), file)}</h3>` }); continue; }
     if (t.startsWith('=> ')) {
@@ -173,15 +198,17 @@ function blocks(lines, file, projects) {
     para.push(t);
   }
   flush();
-  // Clocks that follow one another stand side by side.
+  // Clocks that follow one another stand side by side, and so do pictures.
   const merged = [];
   for (const b of out) {
     const last = merged[merged.length - 1];
     if (b.kind === 'clock' && last && last.kind === 'clocks') last.parts.push(b.html);
     else if (b.kind === 'clock') merged.push({ kind: 'clocks', parts: [b.html] });
+    else if (b.kind === 'pic' && last && last.kind === 'shots') last.parts.push(b.html);
+    else if (b.kind === 'pic') merged.push({ kind: 'shots', parts: [b.html] });
     else merged.push(b);
   }
-  return merged.map((b) => (b.kind === 'clocks' ? `<div class="clocks">\n${b.parts.join('\n')}\n</div>` : b.html)).join('\n');
+  return merged.map((b) => (b.kind === 'clocks' ? `<div class="clocks">\n${b.parts.join('\n')}\n</div>` : b.kind === 'shots' ? `<div class="shots n${b.parts.length}">\n${b.parts.join('\n')}\n</div>` : b.html)).join('\n');
 }
 
 const section = (s, file, projects) =>
@@ -217,6 +244,14 @@ function frames(projects, ninth, file, label) {
 
 function madeList(projects) {
   return `<ul class="made">\n${projects.map((p) => `<li><a href="${esc(p.where)}">${esc(p.name)}</a><span>${inline(p.made, p.file)}</span></li>`).join('\n')}\n</ul>`;
+}
+
+// The foot of a project's page: the one made before it and the one made after it.
+function pager(p, projects) {
+  const before = projects[p.number - 2];
+  const after = projects[p.number];
+  const link = (q, lead) => `<a href="${esc(q.where)}"><span>${lead}</span><b>${esc(q.name)}</b></a>`;
+  return `<nav class="pager" aria-label="The other projects">\n${before ? link(before, 'Made before it') : '<span></span>'}\n${after ? link(after, 'Made after it') : '<span></span>'}\n</nav>`;
 }
 
 // ---- The frame every page wears.
@@ -316,6 +351,7 @@ for (const p of projects.filter((x) => x.sections.length)) {
 <p class="lead">${inline(p.line, p.file)}</p>
 <p><a class="key" href="${esc(p.link)}">Open ${esc(p.name)}</a></p>
 ${p.sections.map((s) => section(s, p.file, projects)).join('\n\n')}
+${pager(p, projects)}
 </article>`;
   pages.push(frame({ path: `/${p.id}/`, title: `${p.name}: ${site.head.name}`, description: p.description || p.line, main }));
 }

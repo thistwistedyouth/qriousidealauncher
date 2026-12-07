@@ -128,6 +128,25 @@ main > section > p, main > section > h2, .steps, .page > *, .page > section > * 
   .made li { grid-template-columns: 15rem minmax(0, 1fr); align-items: baseline; padding: 0.6rem 0; }
 }
 
+/* Pictures in the words: a computer and a phone side by side, or a strip of three. */
+.shots { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 1.25rem 0 1.5rem; align-items: flex-start; }
+.page > section > .shots, main > section > .shots { max-width: none; }
+.shot { margin: 0; min-width: 0; flex: 1 1 20rem; }
+.shot.phone { flex: 0 1 13rem; }
+.shot img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); background: var(--ink); }
+.shot figcaption { font-size: 1rem; line-height: 1.4; color: var(--quiet); margin-top: 0.6rem; max-width: 34rem; }
+.shot figcaption strong { color: var(--ink); }
+.shots.n3 .shot { flex: 1 1 15rem; }
+.shots.n3 .shot img { aspect-ratio: 1 / 1; object-fit: contain; background: #f1eee9; }
+
+/* The foot of a project's page: the one made before it, the one made after it. */
+.pager { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; margin-top: clamp(3rem, 8vw, 5rem); padding-top: 1rem; border-top: 3px solid var(--ink); max-width: none; }
+.pager a { display: flex; flex-direction: column; justify-content: center; gap: 0.1rem; min-height: 44px; text-decoration: none; }
+.pager a:nth-child(2) { text-align: right; align-items: flex-end; }
+.pager a span { font-size: 1rem; color: var(--quiet); }
+.pager a b { font-size: 1.25rem; letter-spacing: -0.01em; line-height: 1.2; }
+.pager a:hover b { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.15em; }
+
 .steps { padding-left: 1.5rem; }
 .steps li { margin-bottom: 0.6rem; padding-left: 0.25rem; }
 .ask { font-size: clamp(2rem, 6.5vw, 3.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; max-width: 12ch; margin: 1.25rem 0 1.5rem; }

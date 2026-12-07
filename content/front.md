@@ -52,6 +52,15 @@ All made by one person who is not a coder. They are in the order they were made,
 
 [the projects]
 
+## The way of making changed three times {#changed}
+The eight were not all made one way. A year ago, in his words, Clive was copying and pasting lines of code. Then the code got a home of its own. Now one AI session starts the next, and a site can go from an idea to a live address in under an hour.
+
+![The player of Spam Radio on a phone: a green screen showing a line of poetry, the track playing, round buttons, four station buttons and a sign saying Spam Radio.](qc-spam-radio-the-player.jpg) **A year ago: pasting.** A chat window wrote pieces of code and he carried them by hand into a website. This is Spam Radio, the first test.
+![RenTherapy's night sky on a computer: small stars each with a song name, around a large star ringed by circles.](qc-rentherapy-the-sky.jpg) **Then: the code has a home.** Sessions worked on the files where they live, and each save uploaded itself. This is RenTherapy, made in a very short time.
+![A list of AI sessions, each named for the leg of a relay it is doing, some beneath others because one started the next.](qc-sessions-starting-each-other.png) **Now: a relay.** One session starts the next. This is a list of sessions starting each other, for Qrious Coding and Fly By Words.
+
+The three pictures are copies from [Qrious Coding](https://qriouscoding.com/journey/), taken on 7 December 2026, where the same story is told in full: [the pasting era](https://qriouscoding.com/journey/1-the-pasting-era/), [the repo era](https://qriouscoding.com/journey/2-the-repo-era/) and [the relay era](https://qriouscoding.com/journey/3-the-relay-era/).
+
 ## How an idea gets launched {#how}
 1. **Say it in one sentence.** And say who it helps.
 2. **Give it a name and a home.** An address of its own, and a place for its code.

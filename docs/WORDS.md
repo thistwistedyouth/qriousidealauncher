@@ -31,6 +31,7 @@ In the body:
 | `1. words` | A numbered list. |
 | `**words**` | Bold. |
 | `[words](https://somewhere/)` | A link. Links inside this site start with a slash: `[How](/#how)`. |
+| `![words for someone who cannot see it](a-file.jpg) A caption` | A picture from `content/pictures/`, with the caption under it if there is one. Pictures on lines one after another stand side by side: a computer one and a phone one (the phone one, named `-phone`, or any tall one, is kept narrow), or a strip of three. A strip of three is made for the front page: use two pictures on a project's page, not three. |
 | `> words` | One very large line. |
 | `=> [words](/somewhere/)` | A key: the one thing to press. |
 | `{address}` | The mailbox's address. The build refuses to show it unless `content/site.md` says the mailbox exists. |
@@ -64,7 +65,7 @@ The three the build knows: `[if applying is open]`, `[if the mailbox exists]`, `
     line: A radio of selected poetry and music.
     made: Made by pasting code from a chat window, a piece at a time.
 
-The colours: coral, sky, yellow, lilac, pink, turquoise, orange, green. Add `picture: a-file.jpg` and `picture words: what it shows` and its frame on the front page shows the picture. Give the file a body, starting with a `## ` heading, and the project gets a page of its own at `/spam-radio/`; its frame then links there.
+The colours: coral, sky, yellow, lilac, pink, turquoise, orange, green. Add `picture: a-file.jpg` and `picture words: what it shows` and its frame on the front page shows the picture. Give the file a body, starting with a `## ` heading, and the project gets a page of its own at `/spam-radio/`; its frame then links there. At the foot of the page are links to the project made before it and the one made after it. Each part of a page is only there if it is true and known: where it is not, say so in a part called "Not told yet", and never guess.
 
 ## Looking before saving
 
