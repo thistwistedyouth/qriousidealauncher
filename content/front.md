@@ -3,7 +3,7 @@ description: Good ideas, launched. See what has been made, how long each took, a
 share title: Qrious Idea Launcher
 share words: From an idea to a live site in forty-seven minutes. See what has been launched, and how.
 headline: Eight things one person made. Yours could be the ninth.
-lead: Not a coder. Each one is live. The last went from an idea to its own address in forty-seven minutes.
+lead: This is where good ideas get launched. Each of these is live, made by one person who is not a coder. The last went from an idea to its own address in forty-seven minutes.
 frames words: Eight things made so far, in the order they were made, and a ninth frame that is empty
 
 [if applying is open]

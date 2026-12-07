@@ -1,18 +1,17 @@
 # Status
 
-## Now (2026-12-07, 03:43)
+## Now (2026-12-07, 03:45)
 
-THE PODCAST AND YOUR IDEA IS IN (the showcase relay, leg 5; brief 06, diary 006). A page of its own, https://qriousidealauncher.com/your-idea/, says: yours could be the first; apply to be on the podcast by one email; what to send (one sentence, and who it helps); the question every launch is held to; what happens next; what is not told yet.
+THE RELAY IS DONE (leg 6, the walk; brief 07, diary 007). Live: https://qriousidealauncher.com/ . The ten-second top was mended: the first words now say what the site is, and the key to apply to the podcast is on the first screen on a computer as well as a phone. All eleven pages were walked: by keyboard, at 390 by 664, with no scripts, every picture's words, every link (45 out, all answer), every weight (front page 382 of 600).
 
-- IT SHOWS ONLY WHAT IS TRUE. Both facts are yes now, so the invitation to apply and the address show. Each state was built and checked: podcast not yet shows "a podcast is being made" with the address for an idea; mailbox not yet shows no address at all.
-- THE MENU, THE FRONT PAGE'S INVITATION AND NINTH FRAME, AND THE LAUNCH PAGE'S KEY all go to it.
-- NO FORM. An application is an email with "My idea" already in its subject line.
-- THE WORDS ARE TEXT FILES in `content/` (`docs/WORDS.md`). The pictures, 24 of them, are in `content/pictures/`.
+- THE SITE IS LIVE with the podcast taking guests and the mailbox existing, as he said.
+- NOTHING ELSE FAILED. See diary 007.
 
 ## Next
 
-1. THE RELAY CARRIES ON BY ITSELF: leg 6, the walk (`docs/RELAY.md`). No stops. Clive checks at the end.
-2. Clive, when it suits: send one email to qrious@qriousidealauncher.com from another address, to see it arrive. A session cannot test that.
+1. Clive: send one email to qrious@qriousidealauncher.com from another address, to see it arrive. A session cannot test that.
+2. Clive: answer what waits below. Each one makes a page truer.
+3. The relay has no leg 7. The ideas in `docs/PLAN.md`, section 8, are his to start.
 
 ## Waiting for Clive
 

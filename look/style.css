@@ -95,7 +95,6 @@ p, ul, ol { margin: 0 0 1rem; }
 }
 @media (min-width: 62rem) {
   .sheet { grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); }
-  .invite { margin-top: auto; }
   .frame { min-height: 10.75rem; }
   .frame.yours { min-height: 10.75rem; }
 }
