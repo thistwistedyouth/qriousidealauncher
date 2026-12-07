@@ -28,7 +28,7 @@ Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the o
 ## The legs
 
 1. THE FRAME (Opus). The chosen look on every page; the words moved into text files in `content/`; the small build; the quick round covering every page; the front page rebuilt from the files, saying the same things as the bones. ALSO (`docs/PLAN.md`, section 7): the picture a shared link shows, and this site's own clock beside the first. DONE, 03:18 (started 03:06, once the upload got through at 03:05). Look B is live on the front page; the words are text files in `content/`; the build and the quick round cover every page; two clocks; the shared link's picture. Brief 02, diary 002.
-2. THE PICTURES (Sonnet; on Clive's computer). Each of the eight live sites opened and pictured on a phone and on a computer, cropped to the site, made small, checked for anything private, one line each in `docs/PICTURES.md`. If a site cannot be opened, say which and carry on. NOT DONE. LEG 2 STARTED, 03:21.
+2. THE PICTURES (Sonnet; on Clive's computer). Each of the eight live sites opened and pictured on a phone and on a computer, cropped to the site, made small, checked for anything private, one line each in `docs/PICTURES.md`. If a site cannot be opened, say which and carry on. DONE, 03:33 (started 03:21). All eight opened. Sixteen pictures, a phone and a computer each, are in `content/pictures/` with their lines in `docs/PICTURES.md`, and the front page's frames show the computer ones. Brief 03, diary 003.
 3. THE EIGHT PAGES (Sonnet). A page for each project, in the parts and the order of `docs/PLAN.md`, section 3, from what qriouscoding.com says in the open. The front page's list gains each project's picture and a link to its page. ALSO (section 7): the strip of three pictures on how the making changed, and Qrious Bee's page told in Qrious Coding's own words. NOT DONE.
 4. HOW AN IDEA GETS LAUNCHED (Sonnet). The launch of Coding for Humanity by the clock, with pictures of each step (the four of GitHub may be copied from Qrious Coding, named as copies with their date), and what a person needs before they start. NOT DONE.
 5. THE PODCAST AND YOUR IDEA (Sonnet). The page of `docs/PLAN.md`, section 3, part 4: apply to be on the podcast, or send in an idea. The invitation to apply is shown only if the prompt says the mailbox exists AND the podcast is taking guests; the address only if the mailbox exists. Otherwise the page says what is being made and that it will say when applying opens. The front page's invitation points to it. ALSO (section 7): the honest invitation, "Yours could be the first". NOT DONE.
@@ -42,6 +42,13 @@ Purpose: the legs that turn the bones into the site of `docs/PLAN.md`, and the o
 - A PROJECT GETS ITS PAGE when its file gains a body. A new file in `content/` is a new page.
 - THE TWO FACTS from the prompt are the top of `content/site.md`. The invitation and the address already show and hide by them.
 - A BROWSER KEEPS OLD STYLES. The stylesheet's address now carries a mark that changes with it. Look at the live site after every save all the same.
+
+## What leg 2 left for the legs after it
+
+- THE PICTURES ARE NAMED `<project>-computer.jpg` (960 by 600) AND `<project>-phone.jpg` (390 by 664), for each of the eight, e.g. `qrious-bee-phone.jpg`. Each project's file already has `picture:` and `picture words:` for the computer one, which the front page frame uses. A project's own page (leg 3) shows both: write them into its body as the build allows, and each needs words for someone who cannot see it. The phone pictures are on the site already but no page shows them yet.
+- ALL EIGHT SITES OPENED. Spam Radio's first screen is a "Click to Play" card and the computer picture is a narrow column on black, because that is how the site looks. LineSwiper's feed shows other people's public cards: their author names were blurred out of both pictures, and any new picture of it must do the same.
+- THE PICTURES ARE THE FIRST SCREEN ONLY, taken 7 Dec 2026 with a browser on Clive's computer. How to take them again is at the foot of `docs/PICTURES.md`. If a leg needs a picture of an inner page of one of those sites, take it the same way and look at it before saving.
+- THE FRONT PAGE WEIGHS ABOUT 286 KILOBYTES now, of the 600 allowed. A project's page has 314 to spare for what it adds.
 
 ## The prompt (the same for every leg; the first line names the leg)
 

@@ -1,17 +1,17 @@
 # Status
 
-## Now (2026-12-07, 03:20)
+## Now (2026-12-07, 03:35)
 
-THE FRAME IS UP (the showcase relay, leg 1; brief 02, diary 002). https://qriousidealauncher.com/ wears look B: nine frames, eight on a colour each and a ninth, empty, that is the visitor's. Under them: two clocks side by side, the eight projects and how each was made, five steps, and the invitation.
+THE PICTURES ARE IN (the showcase relay, leg 2; brief 03, diary 003). All eight live sites opened. Each has a picture on a phone and one on a computer, sixteen in all, and the front page's frames now show the computer ones. https://qriousidealauncher.com/
 
-- THE WORDS ARE TEXT FILES in `content/`. A small build turns them into the site on every save (`docs/WORDS.md`).
-- THE INVITATION IS SHOWN, because Clive said the podcast is taking guests and the mailbox exists: one email to qrious@qriousidealauncher.com. To take it off, change a "yes" to "not yet" at the top of `content/site.md`.
-- A SHARED LINK SHOWS A PICTURE: the timetable, its last row 01:17, Live.
-- THE UPLOAD WORKS. It was refused at the login from 02:07 until Clive mended it at 03:05.
+- THE WORDS ARE TEXT FILES in `content/` (`docs/WORDS.md`). The pictures are in `content/pictures/`, each with a line in `docs/PICTURES.md`.
+- THE INVITATION IS SHOWN (podcast: yes, mailbox: yes). To take it off, change a "yes" to "not yet" at the top of `content/site.md`.
+- LINESWIPER'S PICTURES have the other people's names blurred out of its feed.
+- THE UPLOAD WORKS.
 
 ## Next
 
-1. THE RELAY CARRIES ON BY ITSELF: leg 2, the pictures, then legs 3 to 6 (`docs/RELAY.md`). No stops. Clive checks at the end.
+1. THE RELAY CARRIES ON BY ITSELF: leg 3, the eight pages, then legs 4 to 6 (`docs/RELAY.md`). No stops. Clive checks at the end.
 2. Clive, when it suits: send one email to qrious@qriousidealauncher.com from another address, to see it arrive. A session cannot test that.
 
 ## Waiting for Clive
